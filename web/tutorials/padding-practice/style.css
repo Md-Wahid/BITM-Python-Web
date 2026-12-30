@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.left, .right {
+    border: 2px solid red;
+    width: 100px;
+    height: 100px;
+    color: #f5f5dc;
+    margin-left: 20px;
+}
+
+.left:hover, .right:hover {
+    background-color: cadetblue;
+    font-size: 30px;
+    border-radius: 50%;
+}
+
+.left {
+    padding: 25px;
+    background: #123456;
+    margin-top: 40px;
+}
+.right {
+    /* width: calc; */
+    margin-top: 40px;
+    padding: 30px;
+    /* padding: 10px 30px 5px 15px; */
+    background-color: #654321;
+}
+
+.bd-flag {
+    width: 300px;
+    height: 300px;
+    background-color: #654321;
+    padding: 20px;
+}
+
+.bd-flag .rect {
+    width: 200px;
+    height: 120px;
+    background-color: #00FF00;
+}
+.bd-flag .rect .circ {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FF0000;
+}

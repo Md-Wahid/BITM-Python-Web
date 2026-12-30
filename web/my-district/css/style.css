@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap');
+
+* {
+    color: #5cc8c8;
+}
+
+body {
+    background-color: #5cc8c8;
+    background-image: url('./../images/NGanj-1.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+p, li {
+    font-family: "Playwrite NZ Guides", cursive;
+}
+
+nav > a {
+    color: #aa5050;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: #5cc8c8;
+    text-transform: capitalize;
+    text-align: center;
+    letter-spacing: 5px;
+    font-size: 45px;
+    text-shadow: 3px 3px 4px #000;
+}
+
+h2 {
+    font-size: 30px;
+    counter-reset: #ff9a9a;
+}
+
+.at-a-glance, table * {
+    color: #5cc8c8;
+}
